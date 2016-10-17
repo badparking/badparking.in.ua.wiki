@@ -120,16 +120,13 @@ Content-Type: application/json
     "media": [
       {
         "file": "http://127.0.0.1:8080/media/images/2016/10/06/8898aad0a855491caee21bf989aea206.jpg",
-        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/6d982a52b0e16f8fec14203289c364ba.jpg",
-        "original_filename": "1475716121064.jpg"
+        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/6d982a52b0e16f8fec14203289c364ba.jpg"
       },
       {
         "file": "http://127.0.0.1:8080/media/images/2016/10/06/87cf4e9f31ba4203885954f26195eed4.jpg",
-        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/ffc2128f9a9c0f35e41b9da5e53125b9.jpg",
-        "original_filename": "1475716122767.jpg"
+        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/ffc2128f9a9c0f35e41b9da5e53125b9.jpg"
       }
     ],
-    "media_filenames": [],
     "status": "enqueued",
     "states": [],
     "created_at": "2016-10-06T01:09:12.423445Z",
@@ -162,16 +159,13 @@ Content-Type: application/json
     "media": [
       {
         "file": "http://127.0.0.1:8080/media/images/2016/10/06/ac435bb63499455a89d177194679caf1.jpg",
-        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/0d3f2da7b93a63267442d7021993a3c5.jpg",
-        "original_filename": "1475711410757.jpg"
+        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/0d3f2da7b93a63267442d7021993a3c5.jpg"
       },
       {
         "file": "http://127.0.0.1:8080/media/images/2016/10/06/6e6cd4be207f4f1e889eb1c2847ab998.jpg",
-        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/d67662102339bf725f86b31aa397f4d4.jpg",
-        "original_filename": "1475711413181.jpg"
+        "thumbnail": "http://127.0.0.1:8080/media/CACHE/images/d67662102339bf725f86b31aa397f4d4.jpg"
       }
     ],
-    "media_filenames": [],
     "status": "enqueued",
     "states": [],
     "created_at": "2016-10-06T00:35:05.342246Z",
@@ -212,12 +206,8 @@ Content-Type: application/json
   "media": [ // Список пов'язаних медіа файлів
     {
       "file": "", // URL оригіналу медіа
-      "thumbnail": "", // URL обложки медіа
-      "original_filename": "" // Службове поле
+      "thumbnail": "" // URL обложки медіа
     }
-  ],
-  "media_filenames": [ // Службове поле
-    null
   ],
   "status": "", // Поточний статус заявки
   "states": [ // Історія статусів заявки
